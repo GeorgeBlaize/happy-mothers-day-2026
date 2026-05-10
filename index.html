@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Mother's Day 2026 💖</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at top left, rgba(255,182,193,0.45), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(216,180,254,0.45), transparent 40%),
+    linear-gradient(135deg,#ffe4ec 0%,#f5d0fe 50%,#ffe4e6 100%);
+}
+
+/* Fonts */
+.title-font{
+    font-family:'Dancing Script',cursive;
+}
+
+.main-font{
+    font-family:'Playfair Display',serif;
+}
+
+/* Glow Orbs */
+.bg-orb{
+    position:absolute;
+    border-radius:9999px;
+    filter:blur(90px);
+    opacity:.35;
+    animation:floatOrb 12s ease-in-out infinite alternate;
+}
+
+@keyframes floatOrb{
+    from{
+        transform:translateY(0) translateX(0) scale(1);
+    }
+
+    to{
+        transform:translateY(-40px) translateX(30px) scale(1.1);
+    }
+}
+
+/* ===============================
+   SEQUENCE TYPING ANIMATION
+================================ */
+
+.typing-wrapper{
+    overflow:hidden;
+}
+
+/* Shared typing style */
+.type-seq{
+    overflow:hidden;
+    white-space:nowrap;
+    width:0;
+    display:inline-block;
+    border-right:3px solid #e11d48;
+}
+
+/* Main title */
+.typing-container{
+    animation:
+    typingTitle 6s steps(40,end) forwards,
+    blink .9s infinite;
+
+    animation-delay:.5s;
+}
+
+/* Subtitle */
+.typing-sub{
+    animation:
+    typingSub 7s steps(60,end) forwards,
+    blink 1s infinite;
+
+    animation-delay:7s;
+}
+
+/* Message typing FIXED */
+.message-typing{
+    display:block;
+
+    overflow:hidden;
+
+    white-space:normal;
+
+    word-break:break-word;
+
+    line-height:1.8;
+
+    border-right:3px solid #e11d48;
+
+    width:0;
+
+    animation:
+    typingMessage 14s steps(250,end) forwards,
+    blink 1s infinite;
+
+    animation-delay:15s;
+}
+
+/* Typing animations */
+@keyframes typingTitle{
+    from{ width:0; }
+    to{ width:100%; }
+}
+
+@keyframes typingSub{
+    from{ width:0; }
+    to{ width:100%; }
+}
+
+@keyframes typingMessage{
+    from{
+        width:0;
+    }
+
+    to{
+        width:100%;
+    }
+}
+
+/* Cursor blink */
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+
+/* Mobile Fix */
+@media(max-width:768px){
+
+    body{
+        overflow:auto;
+    }
+
+    .typing-container,
+    .typing-sub{
+        white-space:normal;
+        width:100%;
+        border-right:none;
+        animation:none;
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    .typing-container{
+        animation:fadeUp 2s ease forwards;
+    }
+
+    .typing-sub{
+        animation:fadeUp 2s ease forwards;
+        animation-delay:2s;
+    }
+
+    .message-typing{
+        width:100%;
+        border-right:none;
+
+        animation:fadeUp 3s ease forwards;
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+        animation-delay:4s;
+    }
+}
+
+/* Fade animation */
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Floating hearts */
+.heart{
+    position:absolute;
+    font-size:2rem;
+    opacity:.9;
+    pointer-events:none;
+    animation:floatUp 8s linear forwards;
+    text-shadow:0 0 15px rgba(255,105,180,.8);
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(100vh) scale(.5) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) scale(1.5) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* Flowers */
+.flower{
+    position:absolute;
+    font-size:3rem;
+    animation:bloom 10s linear infinite;
+    opacity:.9;
+    filter:drop-shadow(0 0 12px rgba(255,255,255,.7));
+}
+
+@keyframes bloom{
+    0%{
+        transform:scale(.5) rotate(0deg);
+    }
+
+    50%{
+        transform:scale(1.15) rotate(180deg);
+    }
+
+    100%{
+        transform:scale(.5) rotate(360deg);
+    }
+}
+
+/* Glass Card */
+.glass-card{
+    background:rgba(255,255,255,.2);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+    0 10px 40px rgba(255,105,180,.2),
+    inset 0 0 25px rgba(255,255,255,.25);
+}
+
+/* Glow text */
+.glow-text{
+    text-shadow:
+    0 0 10px rgba(255,255,255,.8),
+    0 0 20px rgba(244,114,182,.9),
+    0 0 40px rgba(192,132,252,.8);
+}
+
+/* Pulse ring */
+.pulse-ring{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:9999px;
+    border:2px solid rgba(255,255,255,.4);
+    animation:pulseRing 2.5s infinite;
+}
+
+@keyframes pulseRing{
+    0%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1.6);
+        opacity:0;
+    }
+}
+
+/* Fade card */
+.fade-up{
+    opacity:0;
+    transform:translateY(40px);
+    animation:fadeCard 2s ease forwards;
+}
+
+@keyframes fadeCard{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Sparkles */
+.sparkle{
+    position:absolute;
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:white;
+    animation:sparkle 3s linear infinite;
+    opacity:0;
+}
+
+@keyframes sparkle{
+    0%{
+        transform:scale(0);
+        opacity:0;
+    }
+
+    50%{
+        transform:scale(1.4);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(0);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Glow Background -->
+<div class="bg-orb w-96 h-96 bg-pink-300 top-0 left-0"></div>
+
+<div class="bg-orb w-[30rem] h-[30rem] bg-purple-300 bottom-0 right-0"></div>
+
+<!-- Decorations -->
+<div id="background" class="absolute inset-0 overflow-hidden"></div>
+
+<div id="sparkles"></div>
+
+<!-- Main -->
+<div class="relative z-10 min-h-screen flex flex-col items-center justify-center px-6 text-center">
+
+<!-- Header -->
+<div class="fade-up flex items-center gap-4 mb-10">
+
+    <div class="relative w-16 h-16 flex items-center justify-center">
+        <div class="pulse-ring"></div>
+        <i class="fa-solid fa-heart text-rose-500 text-5xl animate-pulse"></i>
+    </div>
+
+    <h1 class="text-6xl md:text-7xl font-bold title-font text-rose-600 glow-text">
+        Mom
+    </h1>
+
+    <div class="relative w-16 h-16 flex items-center justify-center">
+        <div class="pulse-ring"></div>
+        <i class="fa-solid fa-heart text-rose-500 text-5xl animate-pulse"></i>
+    </div>
+
+</div>
+
+<!-- Main Title -->
+<div class="typing-wrapper max-w-full">
+
+    <h2 class="type-seq typing-container text-5xl md:text-[7rem] leading-tight font-bold title-font text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-purple-600 to-pink-500 glow-text">
+
+        Happy Mother's Day 💖
+
+    </h2>
+
+</div>
+
+<!-- Year -->
+<div class="fade-up flex justify-center items-center gap-4 mt-6 text-3xl md:text-5xl">
+
+    <span class="text-amber-600 font-semibold">
+        2026
+    </span>
+
+    <i class="fa-solid fa-seedling text-emerald-500 animate-bounce"></i>
+
+</div>
+
+<!-- Subtitle -->
+<div class="typing-wrapper mt-10 max-w-4xl">
+
+    <p class="type-seq typing-sub text-2xl md:text-4xl text-rose-700 title-font">
+
+        To the most beautiful soul in the world 🌸
+
+    </p>
+
+</div>
+
+<!-- Message Card -->
+<div class="fade-up mt-12 max-w-3xl glass-card rounded-[2rem] p-10">
+
+    <div class="overflow-hidden">
+
+        <p class="message-typing text-xl md:text-2xl text-rose-900 italic main-font">
+
+            “Thank you for your endless love, your gentle strength,
+            and the warmth that makes every day brighter.
+            You are our first home, our greatest teacher,
+            and our forever hero.”
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Button -->
+<button onclick="celebrate()"
+
+class="fade-up mt-14 relative overflow-hidden px-12 py-5 rounded-3xl bg-white/80 backdrop-blur-xl text-rose-600 text-xl font-semibold shadow-2xl hover:scale-105 transition-all duration-500 active:scale-95 group">
+
+    <span class="absolute inset-0 bg-gradient-to-r from-pink-300 via-rose-200 to-purple-300 opacity-0 group-hover:opacity-100 transition duration-500"></span>
+
+    <span class="relative flex items-center gap-3">
+
+        Send Love to Mom
+
+        <i class="fa-solid fa-dove group-hover:rotate-12 transition-transform duration-300"></i>
+
+    </span>
+
+</button>
+
+</div>
+
+<!-- Canvas -->
+<canvas id="canvas" class="absolute inset-0 pointer-events-none z-20"></canvas>
+
+<script>
+
+/* Floating Hearts */
+function createHeart(){
+
+    const heart=document.createElement('div');
+
+    heart.className='heart';
+
+    heart.innerHTML=['❤️','💖','💗','💕'][Math.floor(Math.random()*4)];
+
+    heart.style.left=Math.random()*100+'vw';
+
+    heart.style.fontSize=(Math.random()*1.8+1.5)+'rem';
+
+    heart.style.animationDuration=(Math.random()*4+6)+'s';
+
+    document.getElementById('background').appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },12000);
+}
+
+/* Flowers */
+function createFlower(){
+
+    const flower=document.createElement('div');
+
+    flower.className='flower';
+
+    flower.innerHTML=['🌸','🌺','🌷','🌼','🌻'][Math.floor(Math.random()*5)];
+
+    flower.style.left=Math.random()*100+'vw';
+
+    flower.style.top=Math.random()*90+'vh';
+
+    flower.style.animationDuration=(Math.random()*6+8)+'s';
+
+    document.getElementById('background').appendChild(flower);
+
+    setTimeout(()=>{
+        flower.remove();
+    },18000);
+}
+
+/* Sparkles */
+function createSparkle(){
+
+    const sparkle=document.createElement('div');
+
+    sparkle.className='sparkle';
+
+    sparkle.style.left=Math.random()*100+'vw';
+
+    sparkle.style.top=Math.random()*100+'vh';
+
+    document.getElementById('sparkles').appendChild(sparkle);
+
+    setTimeout(()=>{
+        sparkle.remove();
+    },3000);
+}
+
+/* Canvas Particles */
+const canvas=document.getElementById('canvas');
+
+const ctx=canvas.getContext('2d');
+
+let particles=[];
+
+function resizeCanvas(){
+
+    canvas.width=window.innerWidth;
+
+    canvas.height=window.innerHeight;
+}
+
+class Particle{
+
+    constructor(){
+        this.reset();
+    }
+
+    reset(){
+
+        this.x=Math.random()*canvas.width;
+
+        this.y=Math.random()*canvas.height;
+
+        this.size=Math.random()*8+4;
+
+        this.speedX=Math.random()*1-.5;
+
+        this.speedY=Math.random()*-1.5-.5;
+
+        this.opacity=Math.random()*.6+.3;
+
+        this.rotation=Math.random()*360;
+    }
+
+    update(){
+
+        this.x+=this.speedX;
+
+        this.y+=this.speedY;
+
+        if(this.y<-50){
+
+            this.reset();
+
+            this.y=canvas.height+20;
+        }
+    }
+
+    draw(){
+
+        ctx.save();
+
+        ctx.globalAlpha=this.opacity;
+
+        ctx.translate(this.x,this.y);
+
+        ctx.rotate(this.rotation*Math.PI/180);
+
+        ctx.font=this.size+'px Arial';
+
+        ctx.fillText('♡',0,0);
+
+        ctx.restore();
+    }
+}
+
+function initParticles(){
+
+    particles=[];
+
+    for(let i=0;i<100;i++){
+
+        particles.push(new Particle());
+    }
+}
+
+function animateParticles(){
+
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    particles.forEach(particle=>{
+
+        particle.update();
+
+        particle.draw();
+    });
+
+    requestAnimationFrame(animateParticles);
+}
+
+/* Celebration */
+function celebrate(){
+
+    for(let i=0;i<80;i++){
+
+        setTimeout(createHeart,i*20);
+    }
+
+    const messages=[
+        'Love You Mom ❤️',
+        'Best Mom 🌸',
+        'Forever Loved 💖',
+        'Thank You 🌷',
+        'You Are Amazing ✨'
+    ];
+
+    for(let i=0;i<40;i++){
+
+        setTimeout(()=>{
+
+            const msg=document.createElement('div');
+
+            msg.textContent=messages[Math.floor(Math.random()*messages.length)];
+
+            msg.style.position='absolute';
+
+            msg.style.left=Math.random()*100+'vw';
+
+            msg.style.top=Math.random()*80+'vh';
+
+            msg.style.fontSize='1.5rem';
+
+            msg.style.color='#e11d48';
+
+            msg.style.fontWeight='bold';
+
+            msg.style.transition='all 3s ease';
+
+            msg.style.opacity='0';
+
+            msg.style.zIndex='100';
+
+            document.body.appendChild(msg);
+
+            setTimeout(()=>{
+
+                msg.style.opacity='1';
+
+                msg.style.transform='translateY(-200px)';
+
+            },50);
+
+            setTimeout(()=>{
+                msg.remove();
+            },3500);
+
+        },i*50);
+    }
+}
+
+/* Init */
+window.onload=()=>{
+
+    resizeCanvas();
+
+    window.addEventListener('resize',resizeCanvas);
+
+    initParticles();
+
+    animateParticles();
+
+    setInterval(createHeart,350);
+
+    setInterval(createFlower,1400);
+
+    setInterval(createSparkle,300);
+};
+
+</script>
+
+</body>
+</html>
+
